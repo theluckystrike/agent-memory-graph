@@ -1,0 +1,380 @@
+.amg-view {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	padding: 10px 12px;
+}
+
+.amg-topbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.amg-stats {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.amg-topbar-actions {
+	display: flex;
+	gap: 6px;
+}
+
+.amg-focus-card {
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	padding: 10px;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.amg-focus-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.amg-focus-title {
+	font-weight: 600;
+	font-size: var(--font-ui-medium);
+	overflow-wrap: anywhere;
+}
+
+.amg-focus-meta {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.amg-entity-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+.amg-entity-pill {
+	font-size: var(--font-ui-smaller);
+	background: var(--background-primary-alt);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	padding: 1px 6px;
+}
+
+.amg-focus-actions {
+	display: flex;
+	gap: 6px;
+	margin-top: 4px;
+}
+
+.amg-type-badge {
+	font-size: var(--font-ui-smaller);
+	padding: 1px 6px;
+	border-radius: var(--radius-s);
+	background: var(--background-modifier-hover);
+	color: var(--text-normal);
+	text-transform: lowercase;
+	white-space: nowrap;
+}
+
+.amg-type-fact {
+	border-left: 3px solid var(--color-cyan);
+}
+
+.amg-type-decision {
+	border-left: 3px solid var(--color-orange);
+}
+
+.amg-type-preference {
+	border-left: 3px solid var(--color-purple);
+}
+
+.amg-type-procedure {
+	border-left: 3px solid var(--color-green);
+}
+
+.amg-type-episodic {
+	border-left: 3px solid var(--color-yellow);
+}
+
+.amg-filter-bar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+.amg-filter-pill {
+	font-size: var(--font-ui-smaller);
+	padding: 2px 7px;
+	border-radius: var(--radius-s);
+	border: 1px solid var(--background-modifier-border);
+	background: var(--background-primary);
+	color: var(--text-muted);
+	cursor: pointer;
+}
+
+.amg-filter-active {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+	border-color: var(--interactive-accent);
+}
+
+.amg-tabs {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 4px;
+}
+
+.amg-tab {
+	padding: 5px 6px;
+	font-size: var(--font-ui-small);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	cursor: pointer;
+}
+
+.amg-tab-active {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+	border-color: var(--interactive-accent);
+}
+
+.amg-list-body {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.amg-group-heading {
+	font-size: var(--font-ui-smaller);
+	font-weight: 600;
+	color: var(--text-muted);
+	margin-top: 4px;
+}
+
+.amg-node-row {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 2px;
+	width: 100%;
+	text-align: left;
+	padding: 6px 8px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	background: var(--background-primary);
+	cursor: pointer;
+}
+
+.amg-node-row:hover {
+	background: var(--background-modifier-hover);
+}
+
+.amg-node-main {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 6px;
+	width: 100%;
+}
+
+.amg-node-title {
+	font-weight: 500;
+	font-size: var(--font-ui-small);
+	overflow-wrap: anywhere;
+}
+
+.amg-node-detail {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.amg-pro-tools {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	border-top: 1px solid var(--background-modifier-border);
+	padding-top: 8px;
+}
+
+.amg-section-title {
+	font-size: var(--font-ui-smaller);
+	font-weight: 600;
+	color: var(--text-muted);
+}
+
+.amg-pro-btn-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 6px;
+}
+
+.amg-btn-primary {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+	border: 1px solid var(--interactive-accent);
+	border-radius: var(--radius-s);
+	padding: 6px 10px;
+	font-size: var(--font-ui-small);
+	cursor: pointer;
+}
+
+.amg-btn-secondary {
+	background: var(--background-secondary);
+	color: var(--text-normal);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	padding: 5px 8px;
+	font-size: var(--font-ui-smaller);
+	cursor: pointer;
+}
+
+.amg-btn-small {
+	padding: 2px 7px;
+	font-size: var(--font-ui-smaller);
+	border-radius: var(--radius-s);
+	border: 1px solid var(--background-modifier-border);
+	background: var(--background-secondary);
+	cursor: pointer;
+}
+
+.amg-btn-active {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+	border-color: var(--interactive-accent);
+}
+
+.amg-pro-card {
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	background: var(--background-secondary);
+	padding: 10px;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.amg-pro-card-header {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.amg-pro-badge {
+	font-size: var(--font-ui-smaller);
+	font-weight: 600;
+	padding: 1px 6px;
+	border-radius: var(--radius-s);
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+
+.amg-pro-card-title {
+	font-weight: 600;
+	font-size: var(--font-ui-small);
+}
+
+.amg-pro-card-desc {
+	margin: 0;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.amg-pro-card-actions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.amg-pro-upgrade-link {
+	font-size: var(--font-ui-smaller);
+	font-weight: 600;
+}
+
+.amg-empty,
+.amg-empty-inline {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	padding: 4px 0;
+}
+
+.amg-modal {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.amg-modal-controls {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 8px;
+}
+
+.amg-field {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	font-size: var(--font-ui-smaller);
+}
+
+.amg-modal-stats {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.amg-preview-textarea {
+	width: 100%;
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-smaller);
+}
+
+.amg-report-list {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	max-height: 360px;
+	overflow-y: auto;
+}
+
+.amg-report-row {
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	padding: 8px;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.amg-report-title {
+	font-weight: 600;
+	font-size: var(--font-ui-small);
+}
+
+.amg-report-sub {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.amg-row-actions,
+.amg-modal-footer {
+	display: flex;
+	gap: 8px;
+	justify-content: flex-end;
+	flex-wrap: wrap;
+}
+
+@media (width <= 600px) {
+	.amg-modal-controls {
+		grid-template-columns: 1fr;
+	}
+
+	.amg-pro-btn-grid {
+		grid-template-columns: 1fr;
+	}
+}

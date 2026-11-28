@@ -1,0 +1,47 @@
+[
+	{
+		"feature": "side-panel",
+		"caption": "Inspect the active note's 1-hop entity and memory neighborhood in the Agent Memory Graph side panel.",
+		"note": "Agent Architecture.md",
+		"commands": ["agent-memory-graph:open-memory-graph-panel"],
+		"wait": 800
+	},
+	{
+		"feature": "hubs-orphans",
+		"caption": "Filter memories by type and spot dense hub entities or isolated orphan memories.",
+		"note": "Agent Architecture.md",
+		"commands": ["agent-memory-graph:open-memory-graph-panel"],
+		"eval": "document.querySelector('.amg-tab[data-tab=\"hubs\"]')?.click()",
+		"wait": 700
+	},
+	{
+		"feature": "what-pro",
+		"caption": "Interactive What Pro adds modal with live demos for 2-to-3-hop subgraph packing, clusters and bridges, missing links, and Canvas export.",
+		"note": "Agent Architecture.md",
+		"commands": ["agent-memory-graph:what-pro-adds"],
+		"wait": 800,
+		"after": "document.querySelector('.modal-close-button')?.click()"
+	},
+	{
+		"feature": "demo",
+		"caption": "Walkthrough of opening the Agent Memory Graph side panel, switching to Hubs, and previewing Pro features.",
+		"frames": [
+			{
+				"note": "Agent Architecture.md",
+				"commands": ["agent-memory-graph:open-memory-graph-panel"],
+				"hold": 1400
+			},
+			{
+				"note": "Agent Architecture.md",
+				"eval": "document.querySelector('.amg-tab[data-tab=\"hubs\"]')?.click()",
+				"hold": 1200
+			},
+			{
+				"note": "Agent Architecture.md",
+				"commands": ["agent-memory-graph:what-pro-adds"],
+				"hold": 1400
+			}
+		],
+		"after": "document.querySelector('.modal-close-button')?.click()"
+	}
+]

@@ -1,0 +1,11 @@
+{
+	"id": "agent-memory-graph",
+	"name": "Agent Memory Graph",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Explore vault entity and memory graphs and export token-budgeted context packs for AI agents.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike",
+	"isDesktopOnly": false
+}
