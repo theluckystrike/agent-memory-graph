@@ -70,7 +70,7 @@ After an update, Agent Memory Graph opens a What's new tab once to show the rele
 - Generate a missing-link suggestion report from shared entities, unlinked note mentions, and common neighbors.
 - Export the active note subgraph to an Obsidian Canvas file laid out by hop distance and colored by memory type.
 
-Sponsor $5 a month, or $15 once. When you have paid $15 in total, Pro stays on.
+Sponsor $9 a month, or $29 once. When you have paid $29 in total, Pro stays on.
 
 ## FAQ
 
@@ -96,7 +96,7 @@ Report bugs or request improvements on [GitHub Issues](https://github.com/theluc
 
 ## Payment, account and network
 
-The core features are free. Pro features need a GitHub Sponsors sponsorship of theluckystrike: $5 a month or more, or $15 once. A total payment of $15 meets the payment requirement for Pro without further payment. Sign-in and the checks below still apply. Your notes stay readable and editable with or without Pro.
+The core features are free. Pro features need a GitHub Sponsors sponsorship of theluckystrike: $9 a month or more, or $29 once. A total payment of $29 meets the payment requirement for Pro without further payment. Sign-in and the checks below still apply. Your notes stay readable and editable with or without Pro.
 
 [One payment turns on Pro in every NoteMods plugin](https://notemods.com/pro/).
 

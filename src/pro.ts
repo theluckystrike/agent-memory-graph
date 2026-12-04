@@ -7,8 +7,8 @@ export const SPONSORS: SponsorsConfig = {
 	// Public client id of the seller's OAuth App (device flow on, no client secret anywhere).
 	clientId: 'Ov23lic5UPGPZqhBlBGg',
 	sponsorLogin: 'theluckystrike',
-	minMonthlyUsd: 5,
-	oneTimeUsd: 15,
+	minMonthlyUsd: 9,
+	oneTimeUsd: 29,
 	// 0 = a one-time sponsorship turns Pro on for life.
 	oneTimeMonths: 0,
 	// Read-only profile access: the sponsorship tier fields need it. No repository or write access.
@@ -18,7 +18,7 @@ export const SPONSORS: SponsorsConfig = {
 export const PRO_UI = {
 	proSummary:
 		'Pro adds a 2-to-3-hop token-budgeted subgraph packer with Markdown and JSON export, connected-component cluster and bridge-note analysis, a missing-link suggestion report, and Obsidian Canvas subgraph export.',
-	priceText: 'Sponsor $5 a month, or $15 once. When you have paid $15 in total, Pro stays on.',
+	priceText: 'Sponsor $9 a month, or $29 once. When you have paid $29 in total, Pro stays on.',
 };
 
 const PRO_GO_BASE = 'https://notemods.com/pro/go?p=agent-memory-graph&s=';
